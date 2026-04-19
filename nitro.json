@@ -1,0 +1,26 @@
+{
+  "$schema": "https://nitro.margelo.com/nitro.schema.json",
+  "cxxNamespace": [
+    "nitroimagestopdf"
+  ],
+  "ios": {
+    "iosModuleName": "NitroImagesToPdf"
+  },
+  "android": {
+    "androidNamespace": [
+      "nitroimagestopdf"
+    ],
+    "androidCxxLibName": "NitroImagesToPdf"
+  },
+  "autolinking": {
+    "ImagesToPdf": {
+      "all": {
+        "language": "c++",
+        "implementationClassName": "HybridNitroImagesToPdf"
+      }
+    }
+  },
+  "ignorePaths": [
+    "**/node_modules"
+  ]
+}
